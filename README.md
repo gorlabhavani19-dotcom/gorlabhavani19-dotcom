@@ -52,6 +52,9 @@
 🗄️ **SQL Certification**
 ✔ Knowledge of queries, joins, and database operations
 
+📄**Node.js Certification**
+✔️ verified Node.js fundamentals
+
 ---
 
 ## 📌 Goals
