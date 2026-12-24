@@ -43,7 +43,6 @@
 ### Cloud
 
 *Aws
----
 
 ## 📜 Certifications
 
