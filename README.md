@@ -71,7 +71,7 @@
 ## 📫 Connect With Me
 
 * GitHub: https://github.com/gorlabhavani19-dotcom
-* LinkedIn:linkedin.com/in/gorla-bhavani-9a7a4337
+* LinkedIn:https://linkedin.com/in/gorla-bhavani-9a7a4337
 
 ---
 
