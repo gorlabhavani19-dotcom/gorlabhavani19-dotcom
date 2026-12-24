@@ -38,7 +38,7 @@
 ### 🗄️ Database
 
 * SQL
-
+* Mongodb
 ---
 
 ## 📜 Certifications
