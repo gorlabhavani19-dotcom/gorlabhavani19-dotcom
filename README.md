@@ -42,7 +42,7 @@
 
 ### Cloud
 
-*AWS
+*Aws
 ---
 
 ## 📜 Certifications
