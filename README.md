@@ -39,6 +39,10 @@
 
 * SQL
 * Mongodb
+
+### Cloud
+
+*AWS
 ---
 
 ## 📜 Certifications
